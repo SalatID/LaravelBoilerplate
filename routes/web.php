@@ -31,28 +31,6 @@ Route::group(['middleware' => ['auth']], function () {
     Route::get('/dashboard', [AdminCotroller::class, 'dashboard'])->name('dashboard');
     Route::get('/logout', [AuthController::class, 'logout'])->name('logout');
     Route::resource('roles', RoleController::class);
-    
-    Route::resource('peserta', PesilatController::class);
-    Route::post('/peserta/filter', [PesilatController::class, 'applyFilter'])->name('peserta.filter');
-    Route::get('/peserta/filter/reset', [PesilatController::class, 'applyFilter'])->name('peserta.filter.reset');
-
-    Route::resource('kontingen', PesilatController::class);
-    Route::post('/kontingen/filter', [PesilatController::class, 'applyFilter'])->name('kontingen.filter');
-    Route::get('/kontingen/filter/reset', [PesilatController::class, 'applyFilter'])->name('kontingen.filter.reset');
-
-    Route::resource('kategori_usia', PesilatController::class);
-    Route::post('/kategori_usia/filter', [PesilatController::class, 'applyFilter'])->name('kategori_usia.filter');
-    Route::get('/kategori_usia/filter/reset', [PesilatController::class, 'applyFilter'])->name('kategori_usia.filter.reset');
-
-    Route::resource('kategori_tanding', PesilatController::class);
-    Route::post('/kategori_tanding/filter', [PesilatController::class, 'applyFilter'])->name('kategori_tanding.filter');
-    Route::get('/kategori_tanding/filter/reset', [PesilatController::class, 'applyFilter'])->name('kategori_tanding.filter.reset');
-
-    Route::resource('kategori_berat_badan', PesilatController::class);
-    Route::post('/kategori_berat_badan/filter', [PesilatController::class, 'applyFilter'])->name('kategori_berat_badan.filter');
-    Route::get('/kategori_berat_badan/filter/reset', [PesilatController::class, 'applyFilter'])->name('kategori_berat_badan.filter.reset');
-
-
     Route::resource('users', UserManagementController::class);
     Route::resource('permissions', PermisionController::class);
     Route::get('/register/resend/link/{token}', [UserManagementController::class, 'resendActivationLink'])->name('users.resend.activation.link');

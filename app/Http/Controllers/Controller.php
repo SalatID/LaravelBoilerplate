@@ -100,46 +100,6 @@ class Controller extends BaseController
     {
         $menu = [
             [
-                "icon"=>"fas fa-user",
-                "name"=>"Peserta",
-                "src"=>"peserta.index",
-                "permision"=>["peserta_list"],
-                "children"=>[],
-            ],
-            [
-                "icon"=>"fas fa-building",
-                "name"=>"Kontingen",
-                "src"=>"kontingen.index",
-                "permision"=>["kontingen_list"],
-                "children"=>[],
-            ],
-            [
-                "icon"=>"fas fa-database",
-                "name"=>"Master Data",
-                "src"=>"#",
-                "permision"=>["kategori_usia_list","kategori_tanding_list","kategori_berat_badan_list"],
-                "children"=>[
-                    [
-                        "icon"=>"fas fa-bars",
-                        "name"=>"Kategori Usia",
-                        "permision"=>["kategori_usia_list"],
-                        "src"=>"kategori_usia.index"
-                    ],
-                    [
-                        "icon"=>"fas fa-bars",
-                        "name"=>"Kategori Tanding",
-                        "permision"=>["kategori_tanding_list"],
-                        "src"=>"kategori_tanding.index"
-                    ],
-                    [
-                        "icon"=>"fas fa-bars",
-                        "name"=>"Kategori Berat Badan",
-                        "permision"=>["kategori_berat_badan_list"],
-                        "src"=>"kategori_berat_badan.index"
-                    ],
-                ],
-            ],
-            [
                 "id"=>"2",
                 "icon"=>"fas fa-users",
                 "name"=>"User Management",
